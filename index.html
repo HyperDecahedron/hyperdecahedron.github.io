@@ -96,6 +96,11 @@ h3:first-of-type{margin-top:0}
 .card.project p{color:var(--text);font-size:1rem}
 .card.project ul:not(.tags){margin:10px 0 0 18px;color:var(--text)}
 .card.project ul:not(.tags) li{margin-bottom:4px}
+.method{margin-top:16px}
+.method-label{display:block;font-family:var(--head);font-weight:700;font-size:.95rem;color:var(--pink)}
+.method-label::before{content:"> ";color:var(--cyan)}
+.method-chips{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:8px 0 0 !important}
+.method-chips li{border:1px solid var(--line);border-left:2px solid var(--cyan);color:var(--text);padding:3px 10px;font-size:.85rem;margin:0 !important}
 .tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin-top:16px}
 .tags li{border:1px solid var(--line);color:var(--muted);padding:2px 10px;font-size:.85rem}
 .proj-links{margin-top:18px;font-size:.95rem !important;color:var(--muted) !important}
@@ -152,7 +157,7 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
   <!-- INTRO -->
   <div class="wrap hero">
     <div class="photo">
-      <!-- Put your photo at images/profile.jpg -->
+      <!-- Put your photo at images/profile.JPG -->
       <img src="images/profile.JPG" alt="Portrait of Natalia Sempere" onerror="this.remove()">
     </div>
     <div>
@@ -202,6 +207,7 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
             <div>
               <h4>MicroVRide: the 4-in-1 simulator</h4>
               <p>I worked on a VR micromobility simulator that supports four different vehicles. I developed two cybersickness mitigation techniques: an airflow accessory for the Meta Quest 2 and a virtual helmet.</p>
+              <div class="method"><span class="method-label">Methodologies:</span><ul class="method-chips"><li>Within-subjects user study (n = 24, 3 h per participant)</li><li>Usability questionnaires</li><li>Mixed-methods data analysis (qualitative and quantitative)</li></ul></div>
               <ul class="tags"><li>VR</li><li>Cybersickness</li><li>3D modelling</li><li>Micromobility vehicles</li></ul>
             </div>
           </article>
@@ -235,6 +241,7 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
             <div>
               <h4>MR Robot safety configurator</h4>
               <p>I developed an MR app to visualise and edit a robot's safety zones. The zones act as virtual sensors that detect when someone enters the station and immediately halt the physical robot.</p>
+              <div class="method"><span class="method-label">Methodologies:</span><ul class="method-chips"><li>Expert peer review with product designers</li></ul></div>
               <ul class="tags"><li>Safety</li><li>HoloLens</li><li>ABB</li><li>RobotStudio</li></ul>
               <p class="proj-links">See the full video:<br><a href="https://www.youtube.com/watch?v=7OfGL1vI12k&amp;t=2s" target="_blank" rel="noopener">Safety manager - Mixed Reality Robot Studio</a></p>
             </div>
@@ -250,6 +257,7 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
             <div>
               <h4>AR Assembly training</h4>
               <p>I developed an AR app to train operators at Skandia Elevator on a piece assembly process. It was later tested in the factory.</p>
+              <div class="method"><span class="method-label">Methodologies:</span><ul class="method-chips"><li>In-situ usability testing with factory operators (n = 2–3)</li></ul></div>
               <ul class="tags"><li>AR</li><li>HoloLens</li><li>Operator training</li></ul>
               <p class="proj-links">See the full video:<br><a href="https://www.youtube.com/watch?v=J2OwIPxz1mk" target="_blank" rel="noopener">MR Assembly</a></p>
             </div>
@@ -272,6 +280,7 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
                 <li>Designing and implementing particle systems</li>
                 <li>Building a food ordering system integrated with a website</li>
               </ul>
+              <div class="method"><span class="method-label">Methodologies:</span><ul class="method-chips"><li>Pilot user testing with novice users (no prior knowledge of the app)</li></ul></div>
               <ul class="tags"><li>VR</li><li>Meta Quest 2</li></ul>
               <p class="proj-links">More information:<br><a href="https://pancoholic.vercel.app/" target="_blank" rel="noopener">Pancoholic</a></p>
             </div>
@@ -288,6 +297,7 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
             <div>
               <h4>TonguePlay</h4>
               <p>I developed a novel tongue-based input for VR using EMG sensors under the chin. The model predicts the tongue position (left, front, or right) and pressure (0 to 100). With it, users play two VR games using their tongue.</p>
+              <div class="method"><span class="method-label">Methodologies:</span><ul class="method-chips"><li>Within-subjects user studies (n = 37, across several periods)</li><li>User interviews</li><li>Mixed-methods data analysis (qualitative and quantitative)</li></ul></div>
               <ul class="tags"><li>VR</li><li>EMG</li><li>Random Forest Regressor</li><li>OpenBCI</li></ul>
               <p class="proj-links">Read the paper:<br><a href="https://dl.acm.org/doi/10.1145/3831314" target="_blank" rel="noopener">TonguePlay: Non-invasive Tongue Pressure Input for Gaming</a></p>
             </div>
@@ -340,6 +350,7 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
             <div>
               <h4>MR Robot safety configurator</h4>
               <p>I developed an MR app to visualise and edit a robot's safety zones. The zones act as virtual sensors that detect when someone enters the station and immediately halt the physical robot.</p>
+              <div class="method"><span class="method-label">Methodologies:</span><ul class="method-chips"><li>Expert peer review with product designers</li></ul></div>
               <ul class="tags"><li>Safety</li><li>HoloLens</li><li>ABB</li><li>RobotStudio</li></ul>
               <p class="proj-links">See the full video:<br><a href="https://www.youtube.com/watch?v=7OfGL1vI12k&amp;t=2s" target="_blank" rel="noopener">Safety manager - Mixed Reality Robot Studio</a></p>
             </div>
@@ -357,6 +368,7 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
             <div>
               <h4>Robotic gamified framework for upper-limb rehabilitation</h4>
               <p>I developed a robotic gamified framework for upper-limb rehabilitation using ROS, Unity and EMG. It was tested with a real post-stroke patient for a month and presented at the Simposio de Robótica, Bioingeniería y Visión por Computador 2024.</p>
+              <div class="method"><span class="method-label">Methodologies:</span><ul class="method-chips"><li>Longitudinal case study (n = 1, one month)</li></ul></div>
               <ul class="tags"><li>Unity</li><li>EMG</li><li>UR10e</li></ul>
               <p class="proj-links">Read the paper:<br><a href="https://www.mdpi.com/2076-3417/15/20/11007" target="_blank" rel="noopener">A Robotic Gamified Framework for Upper-Limb Rehabilitation</a></p>
             </div>
@@ -372,6 +384,7 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
             <div>
               <h4>A trust study on the Furhat robot microexpressions</h4>
               <p>As part of a group project, I programmed a Furhat robot and conducted a user study to evaluate how its microexpressions influence people's social perception of it while playing a game.</p>
+              <div class="method"><span class="method-label">Methodologies:</span><ul class="method-chips"><li>Within-subjects user study (n = 16)</li><li>Task based on NASA’s space-objects rating test</li></ul></div>
               <ul class="tags"><li>Furhat</li><li>Robot programming</li></ul>
             </div>
           </article>
@@ -391,6 +404,7 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
             <div>
               <h4>TonguePlay</h4>
               <p>I developed a novel tongue-based input for VR using EMG sensors under the chin. The model predicts the tongue position (left, front, or right) and pressure (0 to 100). With it, users play two VR games using their tongue.</p>
+              <div class="method"><span class="method-label">Methodologies:</span><ul class="method-chips"><li>Within-subjects user studies (n = 37, across several periods)</li><li>User interviews</li><li>Mixed-methods data analysis (qualitative and quantitative)</li></ul></div>
               <ul class="tags"><li>VR</li><li>EMG</li><li>Random Forest Regressor</li><li>OpenBCI</li></ul>
               <p class="proj-links">Read the paper:<br><a href="https://dl.acm.org/doi/10.1145/3831314" target="_blank" rel="noopener">TonguePlay: Non-invasive Tongue Pressure Input for Gaming</a></p>
             </div>
@@ -422,6 +436,7 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
             <div>
               <h4>Robotic gamified framework for upper-limb rehabilitation</h4>
               <p>I developed a robotic gamified framework for upper-limb rehabilitation using ROS, Unity and EMG. It was tested with a real post-stroke patient for a month and presented at the Simposio de Robótica, Bioingeniería y Visión por Computador 2024.</p>
+              <div class="method"><span class="method-label">Methodologies:</span><ul class="method-chips"><li>Longitudinal case study (n = 1, one month)</li></ul></div>
               <ul class="tags"><li>Unity</li><li>EMG</li><li>UR10e</li></ul>
               <p class="proj-links">Read the paper:<br><a href="https://www.mdpi.com/2076-3417/15/20/11007" target="_blank" rel="noopener">A Robotic Gamified Framework for Upper-Limb Rehabilitation</a></p>
             </div>
@@ -436,6 +451,7 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
             <div>
               <h4>Sounds for Nap</h4>
               <p>I conducted EEG tests with different sounds to study brain activity during sleep, with more than 50 hours of user testing.</p>
+              <div class="method"><span class="method-label">Methodologies:</span><ul class="method-chips"><li>Within-subjects study (n = 8, 5 sessions of 4 h each)</li></ul></div>
               <ul class="tags"><li>EEG</li><li>User testing</li></ul>
             </div>
           </article>
@@ -455,6 +471,7 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
             <div>
               <h4>TonguePlay</h4>
               <p>I developed a novel tongue-based input for VR using EMG sensors under the chin. The model predicts the tongue position (left, front, or right) and pressure (0 to 100). With it, users play two VR games using their tongue.</p>
+              <div class="method"><span class="method-label">Methodologies:</span><ul class="method-chips"><li>Within-subjects user studies (n = 37, across several periods)</li><li>User interviews</li><li>Mixed-methods data analysis (qualitative and quantitative)</li></ul></div>
               <ul class="tags"><li>VR</li><li>EMG</li><li>Random Forest Regressor</li><li>OpenBCI</li></ul>
               <p class="proj-links">Read the paper:<br><a href="https://dl.acm.org/doi/10.1145/3831314" target="_blank" rel="noopener">TonguePlay: Non-invasive Tongue Pressure Input for Gaming</a></p>
             </div>
@@ -470,6 +487,7 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
             <div>
               <h4>Generative AI on sounds and images</h4>
               <p>As part of a group project, we explored how generative AI can create visual representations of music. I programmed the pipeline to extract audio features and generate the images.</p>
+              <div class="method"><span class="method-label">Methodologies:</span><ul class="method-chips"><li>Online questionnaires (n = 12)</li></ul></div>
               <ul class="tags"><li>GenAI</li><li>Sounds</li></ul>
             </div>
           </article>
@@ -586,6 +604,7 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
             <div>
               <h4>Cathletics</h4>
               <p>This was my first ever project in Figma! In a group project, we created an app to help with sports injury recovery. I contributed to the entire design process, including user interviews, state-of-the-art research, Figma prototypes, and usability testing.</p>
+              <div class="method"><span class="method-label">Methodologies:</span><ul class="method-chips"><li>User interviews (n = 10)</li><li>Wireframing</li><li>In-home usability testing with the interviewed users (n = 10)</li></ul></div>
               <ul class="tags"><li>Figma</li><li>UX</li></ul>
             </div>
           </article>
